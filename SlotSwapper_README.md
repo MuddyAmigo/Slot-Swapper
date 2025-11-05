@@ -77,8 +77,8 @@ API Endpoints
 
 | Method | Endpoint | Description | Auth |
 |--------|-----------|--------------|------|
-| POST | `/auth/signup` | Create account | ❌ |
-| POST | `/auth/login` | Log in and get JWT | ❌ |
+| POST | `/auth/signup` | Create account | ✅ |
+| POST | `/auth/login` | Log in and get JWT | ✅ |
 | GET | `/users/me` | Get logged-in user info | ✅ |
 | GET | `/events` | Fetch user’s events | ✅ |
 | POST | `/events` | Create event | ✅ |
